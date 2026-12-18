@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>app.fourthdot.mac</string>
+	<key>CFBundleName</key>
+	<string>Drag2Quit</string>
+	<key>CFBundleExecutable</key>
+	<string>Drag2Quit</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleVersion</key>
+	<string>2</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.2</string>
+	<key>SUFeedURL</key>
+	<string>https://github.com/h4ji/Drag2Quit/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>01kjrNT8/Ov6fSHglB4IStpxgsA4rS3hiNH6ahV7MYw=</string>
+	<key>SURequireSignedFeed</key>
+	<true/>
+	<key>SUVerifyUpdateBeforeExtraction</key>
+	<true/>
+	<key>SUAllowsPackageUpdates</key>
+	<false/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUAutomaticallyUpdate</key>
+	<false/>
+	<key>SUScheduledCheckInterval</key>
+	<integer>1209600</integer>
+	<key>CFBundleIconFile</key>
+	<string>Drag2Quit.icns</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Drag2Quit</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>zh-Hans</string>
+		<string>zh-Hant</string>
+		<string>ja</string>
+		<string>ko</string>
+		<string>fr</string>
+		<string>de</string>
+		<string>es</string>
+		<string>it</string>
+		<string>pt</string>
+		<string>ru</string>
+		<string>ar</string>
+		<string>hi</string>
+		<string>nl</string>
+		<string>tr</string>
+		<string>pl</string>
+		<string>id</string>
+	</array>
+</dict>
+</plist>
